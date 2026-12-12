@@ -465,6 +465,7 @@ export default function Survey({ tab, lang }) {
                     name="studentName"
                     type="text"
                     autoComplete="name"
+                    enterKeyHint="next"
                     value={form.studentName}
                     onChange={(event) => update("studentName", event.target.value)}
                     placeholder={t({ en: "e.g. Ali Raza", ur: "مثال: علی رضا" }, lang)}
@@ -479,6 +480,8 @@ export default function Survey({ tab, lang }) {
                     id="dob"
                     name="dob"
                     type="date"
+                    autoComplete="bday"
+                    enterKeyHint="next"
                     max={today}
                     value={form.dob}
                     onChange={(event) => update("dob", event.target.value)}
@@ -493,6 +496,7 @@ export default function Survey({ tab, lang }) {
                     id="current-school"
                     name="currentSchool"
                     type="text"
+                    enterKeyHint="next"
                     value={form.currentSchool}
                     onChange={(event) => update("currentSchool", event.target.value)}
                     placeholder={t({ en: "Name of the current school", ur: "موجودہ اسکول کا نام" }, lang)}
@@ -518,6 +522,7 @@ export default function Survey({ tab, lang }) {
                     name="guardianName"
                     type="text"
                     autoComplete="name"
+                    enterKeyHint="next"
                     value={form.guardianName}
                     onChange={(event) => update("guardianName", event.target.value)}
                     placeholder={t({ en: "Full name of the parent or guardian", ur: "والد یا سرپرست کا پورا نام" }, lang)}
@@ -528,7 +533,7 @@ export default function Survey({ tab, lang }) {
                 </div>
                 <div className="field">
                   <label htmlFor="relationship">{t({ en: "Relationship", ur: "رشتہ" }, lang)}</label>
-                  <select id="relationship" name="relationship" value={form.relationship} onChange={(event) => update("relationship", event.target.value)}>
+                  <select id="relationship" name="relationship" enterKeyHint="next" value={form.relationship} onChange={(event) => update("relationship", event.target.value)}>
                     <option value="">{t({ en: "Select relationship (optional)", ur: "رشتہ منتخب کریں (اختیاری)" }, lang)}</option>
                     {RELATIONSHIP_OPTIONS.map((option) => (
                       <option key={option.value} value={option.value}>{t(option.label, lang)}</option>
@@ -543,6 +548,7 @@ export default function Survey({ tab, lang }) {
                     type="tel"
                     inputMode="tel"
                     autoComplete="tel"
+                    enterKeyHint="next"
                     dir="ltr"
                     value={form.phone}
                     onChange={(event) => update("phone", event.target.value)}
@@ -574,6 +580,7 @@ export default function Survey({ tab, lang }) {
                     id="area"
                     name="area"
                     type="text"
+                    enterKeyHint="done"
                     value={form.area}
                     onChange={(event) => update("area", event.target.value)}
                     placeholder={t({ en: "e.g. Bumbay Bazar, Layyah", ur: "مثال: بمبے بازار، لایہ" }, lang)}

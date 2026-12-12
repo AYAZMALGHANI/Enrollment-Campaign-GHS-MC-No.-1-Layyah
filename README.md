@@ -52,6 +52,8 @@ Recommended image size: 1600 × 1000 px, JPG or PNG, under 500 KB. Follow the sc
 
 The survey is a three-step form with validation, a review step, and a local application reference (`GHS-26-######`). Submissions are saved in the browser's `localStorage` under `ghs-mc1-applications-2026` (up to 50 records). This keeps the app self-contained and avoids collecting personal data through an unauthenticated endpoint.
 
+The form uses native autocomplete hints (name, phone, email, date of birth) and mobile enter-key hints (`next` / `done`) so parents can move through the steps quickly on a phone without hunting for the buttons.
+
 For production use, connect the form to a school-approved intake service or database. The success screen currently offers printing, PDF saving, and a plain-text download; it also shows a clear note about local storage. A mailto fallback appears automatically if `SCHOOL.contact.email` is set.
 
 ## Accessibility
