@@ -1,0 +1,31 @@
+{
+  "name": "enrollment-campaign-ghs-mc-no.-1-layyah",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AYAZMALGHANI/Enrollment-Campaign-GHS-MC-No.-1-Layyah.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AYAZMALGHANI/Enrollment-Campaign-GHS-MC-No.-1-Layyah/issues"
+  },
+  "homepage": "https://github.com/AYAZMALGHANI/Enrollment-Campaign-GHS-MC-No.-1-Layyah#readme",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  },
+  "type": "module"
+}
